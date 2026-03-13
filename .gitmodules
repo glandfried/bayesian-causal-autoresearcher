@@ -1,3 +1,6 @@
 [submodule "submodules/lfiaschi-fork-bayesian-autoresearcher"]
 	path = submodules/lfiaschi-fork-bayesian-autoresearcher
 	url = git@github.com:glandfried/lfiaschi-fork-bayesian-autoresearcher.git
+[submodule "submodules/karpathy-fork-autoresearch"]
+	path = submodules/karpathy-fork-autoresearch
+	url = git@github.com:glandfried/karpathy-fork-autoresearch.git
